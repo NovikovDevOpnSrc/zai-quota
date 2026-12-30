@@ -1,0 +1,7 @@
+# personal / local-only files — never publish
+HANDOFF.md
+reset-log.jsonl
+*.key
+*.txt
+.env
+node_modules/
