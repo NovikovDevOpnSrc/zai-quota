@@ -37,7 +37,7 @@ plan: lite
 5h:    1398/2000 used (69%), remaining 601, next reset 30.12, 06:29
 week:  3417/10000 used (34%), remaining 6582, next reset 30.12, 22:46
 FIVE_HOUR cards: 1 available of 2
-  recordId=3661717 grant=DIRECT available=true expires 30.12, 03:45 local
+  recordId=1234567 grant=DIRECT available=true expires 30.12, 03:45 local
 ```
 
 Exit codes: `0` success · `1` bad args / API error · `2` no available card · `3` applied but verification warning.
